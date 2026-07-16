@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Student</title>
+</head>
+<body>
+
+<h2>Edit Student</h2>
+
+<form action="/update/<%= student._id %>" method="POST">
+
+    Reg No:
+    <input type="text" name="regNo" value="<%= student.regNo %>"><br><br>
+
+    Name:
+    <input type="text" name="name" value="<%= student.name %>"><br><br>
+
+    Department:
+    <input type="text" name="department" value="<%= student.department %>"><br><br>
+
+    Year:
+    <input type="text" name="year" value="<%= student.year %>"><br><br>
+
+    Mobile:
+    <input type="text" name="mobile" value="<%= student.mobile %>"><br><br>
+
+    <button type="submit">Update</button>
+
+</form>
+
+</body>
+</html>
